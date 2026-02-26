@@ -5,9 +5,14 @@ const movies = {
   genre : ["Kapal Laut","Drama","Romance","Epic"],
   cast : ["Ali DeCaprio","Kate Winslate","Billie Jane","Ketty Bates"],
   getterInformationAboutMovie : function(){
+    let result = ""
+    for(let i = 0 ; i < this.genre.length;i++){
+      result += `${this.genre[i]}${i<this.genre.length-1 ? "," : ""}`
+    }
     console.log(`
     Judul Film: ${this.title}
     Gambar    : ${this.image}
+    Genre     : ${result}
     Genre     : ${this.genre.join(",")}
     `)
   },
