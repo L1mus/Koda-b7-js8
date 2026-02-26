@@ -1,0 +1,38 @@
+const movies = {
+  id:1,
+  title:"Titanic",
+  Image: "https://link-gambar/Titanic.png",
+  genre : ["Kapal Laut","Drama","Romance","Epic"],
+  cast : ["Ali DeCaprio","Kate Winslate","Billie Jane","Ketty Bates"],
+  getterInformationAboutMovie : function(){
+    console.log(`
+    Judul Film: ${this.title}
+    Gambar    : ${this.image}
+    Genre     : ${this.genre.join(",")}
+    `)
+  },
+  getterCasterFilm: function(){
+    //build-in
+    this.cast.forEach(value =>{
+      console.log(`
+      Cast Name : ${value}
+      `)
+    })
+  },
+  setterChangeTitleMovie:function (newTitle){
+    this.title = newTitle;
+  },
+  setterChangeUrlImgMovie : function(newUrlImg){
+    this.image = newUrlImg;
+  }
+}
+
+movies.getterInformationAboutMovie()
+movies.getterCasterFilm()
+console.log("Sebelum di ubah",movies.title)
+movies.setterChangeTitleMovie("Kapal Tenggelam")
+console.log("Sesudah di ubah",movies.title)
+
+movies.setterChangeUrlImgMovie("https://link-gambar/KapalTenggelam.png")
+console.log("Sesudah di rubah",movies.image)
+
