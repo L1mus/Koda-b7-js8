@@ -12,6 +12,12 @@ const movies = {
     `)
   },
   getterCasterFilm: function(){
+    //biasa
+    for(let i = 0 ; i< this.cast.length ; i++){
+      console.log(`
+      Cast Name : ${this.cast[i]}
+      `)
+    }
     //build-in
     this.cast.forEach(value =>{
       console.log(`
